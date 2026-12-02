@@ -175,7 +175,6 @@ let cb0Primary = [
     "jelli_jennifer",
     "eva_mp3",
     "takanasin",
-    "maribett",
     "milinamarvelous",
     "mollybabyx",
 
@@ -262,6 +261,7 @@ let cb1Primary = [
     // getting to know, 1-1
     "sofiarose2",
     "moonligt_iris",
+    "maribett",
     "annybastet",
     "emma_brewn",
     "milenazar",
