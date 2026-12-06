@@ -207,7 +207,6 @@ let cb0Primary = [
     "veliasai",
     "mika_reid",
     "skyemaeee",
-    "christina_hammond",
     "brookebaex",
     "dottiebudrovich",
 
@@ -266,6 +265,7 @@ let cb1Primary = [
     "emma_brewn",
     "milenazar",
     "rubiegoosen",
+    "christina_hammond",
 
     // couples, 1-1
     "tassiarauj"
