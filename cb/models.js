@@ -202,7 +202,6 @@ let cb0Primary = [
     "melissalemi",
     "mollydo11",
     "lanamaex",
-    "mary_meys",
     "feel_me_00",
     "veliasai",
     "mika_reid",
@@ -236,8 +235,8 @@ let cb0Primary = [
     // getting to know, 0-4
     "leiavelvet",
     "mariameella",
-    "like_pie",
 
+    "mary_meys",
     "cute_shine",
 
     // strictly eye candy, 0-4
@@ -266,6 +265,7 @@ let cb1Primary = [
     "milenazar",
     "rubiegoosen",
     "christina_hammond",
+    "like_pie",
 
     // couples, 1-1
     "tassiarauj"
