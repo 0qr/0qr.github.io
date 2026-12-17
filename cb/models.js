@@ -234,7 +234,6 @@ let cb0Primary = [
 
     // getting to know, 0-4
     "leiavelvet",
-    "mariameella",
 
     "mary_meys",
     "cute_shine",
@@ -265,6 +264,7 @@ let cb1Primary = [
     "milenazar",
     "rubiegoosen",
     "christina_hammond",
+    "mariameella",
     "like_pie",
 
     // couples, 1-1
