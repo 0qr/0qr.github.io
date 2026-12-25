@@ -131,7 +131,6 @@ let fn__cbNightShift = async () => { cbNightShift.forEach(m => addModel(m, 35));
 let cb0Primary = [
     "xxlika",
 
-    "chloe__rose_", // "yamaguchi_",
     "onecuteangel",
 
     "juliet_bb",
@@ -185,6 +184,7 @@ let cb0Primary = [
     "allfine_", // "sweetgirlandbigcock",
     "vilanelle_1",
     "x_lina",
+    "chloe__rose_", // "yamaguchi_",
 
     "wynol",
     "eva_doll_4u", // "elizabad",
